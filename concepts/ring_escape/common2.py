@@ -27,7 +27,7 @@ P = dict(gap=np.deg2rad(PRM.get("gap_deg", 36)), omega=PRM.get("omega", 2.9),
          spiral=np.deg2rad(PRM.get("spiral_deg", 7)), twist=PRM.get("twist", 0.03), vmin=600.0,
          phi0=np.pi / 2)
 
-OUTRO = 3.6                     # seconds after the last escape
+OUTRO = float(PRM.get("outro", 3.6))   # seconds after the last escape
 
 
 def gap_center(k, t):

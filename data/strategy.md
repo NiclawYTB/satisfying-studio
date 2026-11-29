@@ -29,10 +29,14 @@
 - À proposer à Nicolas si ça stagne encore : tester un 4e jeu (boule qui grossit, boules qui se dédoublent,
   course de billes) à la place d'un créneau, ou des vidéos plus courtes (~15 s) pour le taux de visionnage complet.
 
-### Semaine du 30/11 au 06/12 (préparée le 29/11 vers 20h)
-- 21 vidéos générées (7 cercle à 17-19 anneaux, 7 barrières à 18-19, 7 Galton), durées 22-28,6 s ;
-  1 cercle de 30,3 s refait avec une autre graine (49539) pour rester sous ~28 s.
-- Hébergées sur la branche `media`, importées dans vidIQ, 21 brouillons TikTok (public, commentaires,
-  confirmation musicale) aux créneaux ~12h15 / 18h40 / 21h20 ±10 min, ordre des jeux tournant.
-- 21 légendes nouvelles, toutes différentes. Crédits vidIQ : 44 → 34 (analyse 2 × 5).
-- En attente de l'OK de Nicolas pour publier.
+### Semaine du 30/11 au 06/12 (préparée le 29/11 au soir) — nouvelle formule
+- Une 1re série de 21 vidéos dans l'ancien format (22-28 s, 1 jeu de chaque par jour) a été préparée, puis
+  abandonnée : Nicolas a jugé la semaine passée « un gros flop » et a choisi de changer la formule.
+- Nouvelle formule testée cette semaine (accord de Nicolas le 29/11) :
+  - vidéos courtes ~12-14 s (`make_video.py --short`) pour viser un meilleur taux de visionnage complet ;
+  - accroche en gros texte pendant les ~1,5 premières secondes (sert aussi de couverture) ;
+  - nouveau jeu `grow_bounce` : la boule grossit à chaque rebond jusqu'à remplir le cercle (1 par jour) ;
+  - les 2 autres créneaux du jour tournent entre barrières (5), Galton (5) et cercle (4, le plus faible).
+- Mêmes 21 brouillons vidIQ réutilisés (vidéo et légende remplacées), mêmes créneaux ~12h15 / 18h40 / 21h20.
+- Crédits vidIQ : 44 → 34 (analyse 2 × 5).
+- À vérifier le 06/12 : vues de `grow_bounce` contre les anciens jeux, et vues des vidéos courtes contre ~180.

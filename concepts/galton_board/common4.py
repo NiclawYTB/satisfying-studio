@@ -22,7 +22,7 @@ RATE0, RATE1 = float(PRM.get("rate0", 12)), float(PRM.get("rate1", 55))
 HUE0 = float(PRM.get("hue_start", 0.0))
 HUE_SPAN = float(PRM.get("hue_span", 0.9))
 SAT = float(PRM.get("saturation", 0.6))
-OUTRO = 4.2
+OUTRO = float(PRM.get("outro", 4.2))
 
 
 def peg_xy(r, j):
