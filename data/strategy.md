@@ -40,3 +40,18 @@
 - Mêmes 21 brouillons vidIQ réutilisés (vidéo et légende remplacées), mêmes créneaux ~12h15 / 18h40 / 21h20.
 - Crédits vidIQ : 44 → 34 (analyse 2 × 5).
 - À vérifier le 06/12 : vues de `grow_bounce` contre les anciens jeux, et vues des vidéos courtes contre ~180.
+
+### Analyse du 06/12/2026 (stats relevées le 06/12 vers 19h) — semaine du 07 au 13/12
+- **Semaine du 30/11 : rien n'a été publié.** Les 21 brouillons de la nouvelle formule sont restés en brouillon
+  dans vidIQ (l'OK n'est jamais arrivé dans la session). Aucune donnée sur le format court ni sur `grow_bounce`.
+  Dernière vidéo en ligne : 29/11 à 21h22.
+- Les 22 vidéos publiées du 22 au 29/11 : moyenne 187 vues (plateau 140-250 ; les 2 cercles à 21-22 anneaux
+  restent à ~80), 91 likes pour 4 109 vues (2,2 %), toujours 0 commentaire et 0 partage.
+- Par jeu : barrières 197 vues moy., Galton 189, cercle 176. Créneaux : 12h ≈ 193, 18h40 ≈ 167, 21h20 ≈ 190.
+- La vidéo test du 21/11 (cercle, hors posted.csv) reste la meilleure du compte : 706 vues.
+- Décision : on teste enfin la formule validée le 29/11 — vidéos courtes 12-17 s avec accroche, `grow_bounce`
+  1 fois par jour (à chaque créneau à tour de rôle), barrières 5, Galton 5, cercle 4 ; légendes de la semaine
+  passée réutilisées (jamais publiées). 21 nouveaux brouillons vidIQ ; les 21 anciens restent en brouillon, inutilisés.
+- Crédits vidIQ : 34 → 29 (un seul appel `vidiq_tiktok_my_post_analytics`, limit 50 : toutes les vidéos pour 5 crédits).
+- Statut : brouillons prêts, en attente de l'OK de Nicolas.
+- À vérifier le 13/12 : vues des vidéos courtes contre ~187, et `grow_bounce` contre les autres jeux.

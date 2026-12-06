@@ -16,7 +16,10 @@ sauf ce dépôt.
 
 ## 1. Analyser le compte (≈ 10 crédits vidIQ)
 1. `vidiq_balance` : s'il reste moins de 15 crédits, sauter l'analyse et garder le mélange de la semaine passée.
-2. `vidiq_tiktok_profile_videos` avec le handle de `config.json` (1 à 2 appels, ~10 vidéos par appel).
+2. `vidiq_tiktok_my_post_analytics` (platformAccountId du compte, `limit` 50, `period` last_30_days) : toutes les
+   vidéos en 1 appel (5 crédits). À défaut, `vidiq_tiktok_profile_videos` avec le handle (~10 vidéos par appel).
+   Vérifier aussi `vidiq_social_post_list` : des brouillons de la semaine passée encore en `draft` veulent dire
+   que l'OK n'est jamais arrivé et que rien n'a été publié — le dire dans le résumé.
 3. Associer chaque vidéo à une ligne de `data/posted.csv` (par la légende) et remplir `views, likes, comments,
    shares` + `checked_at`.
 4. Calculer les vues moyennes par `concept` et par `palette`/`n_rings`. Ajouter un court bilan daté dans
