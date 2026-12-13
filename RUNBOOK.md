@@ -72,6 +72,8 @@ créneaux libres avec `vidiq_social_post_draft_update` (nouvelle révision) avan
   si vidIQ renvoie `temporarilyUnavailable`, puis relancer les brouillons concernés (même postId/revision).
 - Sons : Nicolas trouve les aigus agressifs. Ne pas monter les notes au-dessus de ~C6, garder le passe-bas
   (`Mixer.render(lowpass=...)`), éviter les scintillements très aigus.
+- Accroches (`--short`) : le tirage au hasard sort souvent `ATTENDS LA FIN…` (12/21 le 13/12). Vérifier la
+  liste des accroches dans les `.json` et refaire les vidéos en trop avec `--hook "…"` (même graine = même vidéo).
 
 ## 6. Enregistrer
 Ajouter les 21 lignes à `data/posted.csv` (date, heure, concept, seed, palette, n_rings, durée, légende,

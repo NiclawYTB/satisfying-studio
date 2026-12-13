@@ -55,3 +55,19 @@
 - Crédits vidIQ : 34 → 29 (un seul appel `vidiq_tiktok_my_post_analytics`, limit 50 : toutes les vidéos pour 5 crédits).
 - Statut : brouillons prêts, en attente de l'OK de Nicolas.
 - À vérifier le 13/12 : vues des vidéos courtes contre ~187, et `grow_bounce` contre les autres jeux.
+
+### Analyse du 13/12/2026 (stats relevées le 13/12 vers 19h) — semaine du 14 au 20/12
+- **Semaine du 07/12 : rien publié non plus** (2e semaine de suite). Les 21 brouillons sont restés en brouillon
+  dans vidIQ, l'OK n'est pas arrivé. Dernière vidéo en ligne : 29/11 à 21h22 → compte silencieux depuis 2 semaines.
+  42 anciens brouillons (semaines du 30/11 et du 07/12) restent inutilisés dans vidIQ, dates passées.
+- Stats quasi identiques au 06/12 (aucune nouvelle vidéo) : 22 vidéos, 4 113 vues (moy. 187), 92 likes (2,2 %),
+  0 commentaire, 1er partage (cercle du 28/11 18h37). Par jeu : barrières 197, Galton 189, cercle 176.
+  Créneaux : 12h ≈ 194, 18h40 ≈ 167, 21h20 ≈ 190. Vidéo test du 21/11 toujours la meilleure : 706 vues.
+- Décision : la formule courte n'a toujours pas été testée → on la garde telle quelle. 21 nouvelles vidéos
+  12-17 s avec accroche, `grow_bounce` 1 fois par jour (créneau qui tourne), barrières 5, Galton 5, cercle 4
+  (10-12 anneaux). Accroches variées (`ATTENDS LA FIN…` seulement 5/21 : `make_video.py` la tirait 12 fois sur 21,
+  8 vidéos refaites avec `--hook`). Légendes neuves, plusieurs questions pour tenter d'obtenir des commentaires.
+- Crédits vidIQ : 150 (recharge, prochaine le 11/01) → 145 (un appel `vidiq_tiktok_my_post_analytics`).
+- Statut : 21 brouillons prêts, en attente de l'OK de Nicolas.
+- À vérifier le 20/12 (si publié) : vues des vidéos courtes contre ~187, `grow_bounce` contre les autres jeux,
+  et si les légendes-questions déclenchent enfin des commentaires.
